@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Eudoxus Sans";
+  src: url("/fonts/EudoxusSans-Medium-BF659b6cb1c14cb.ttf") format("truetype");
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #fff;
+  --font-custom: "Eudoxus Sans", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  height: 100vh;
+  width: 100%;
+}
+
+.bg-double {
+  background: linear-gradient(87.24deg, #22293a 0.69%, #29344d 99.64%);
+}
+.bg {
+  background: url("/assets/cashback/mask-group.png");
+}
+
+.bg-cashback {
+  background: linear-gradient(
+    87.24deg,
+    rgba(66, 29, 104, 0.2),
+    rgba(137, 28, 252, 0.2)
+  );
+}
+@media screen and (max-width: 601px) {
+  .bg-cashback-res {
+    background: linear-gradient(
+      87.24deg,
+      rgb(66 29 104 / 85%),
+      rgb(137 28 252 / 84%)
+    );
+  }
+}
+
+/* .owl-item.active.center .testimonial-card{
+  padding: 50px 25px;
+} */
+.owl-theme .owl-dots .active span {
+  background-color: #aa5aff !important;
+  width: 24.43px !important;
+}
+.owl-theme .owl-dots .owl-dot span {
+  margin: 5px 2px !important;
+}
+.owl-theme .owl-dots {
+  position: absolute;
+  width: 100%;
+  bottom: -120px;
+  left: 0;
+}
+/* card css */
+
+.card {
+  border-radius: 30px;
+}
+
+.card-inner {
+  position: relative;
+  padding-bottom: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.card-back {
+  color: #fff;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.7) 100%
+  );
+  backdrop-filter: blur(24px);
+  transform: rotateY(180deg);
+}
+/* .card {
+  perspective: 800px;
+}
+
+.card__content {
+  transform-style: preserve-3d;
+  transition: transform 1s;
+}
+
+.card:hover .card__content {
+  transform: rotateY(180deg);
+}
+
+.card__front,
+.card__back {
+  backface-visibility: hidden;
+}
+
+.card__back {
+  transform: rotateY(180deg);
+}
+.card:hover .card__back{
+  backface-visibility: visible;
+} */
+
+.card-back-1 {
+  background-image: url(../../public/assets/PlayWinAndMultiplyYourWinnings/Vertical-Banner.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.card-back-2 {
+  background-image: url(../../public/assets/PlayWinAndMultiplyYourWinnings/Vertical-Banner-1.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.card-back-3 {
+  background-image: url(../../public/assets/PlayWinAndMultiplyYourWinnings/Banner.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.card-back-4 {
+  background-image: url(../../public/assets/PlayWinAndMultiplyYourWinnings/Vertical-Banner-2.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.card-back-5 {
+  background-image: url(../../public/assets/PlayWinAndMultiplyYourWinnings/Banner-1.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.our-img img:nth-child(9){
+  width: auto !important;
+  margin-right: 25px;
+}
+.our-img img:nth-child(8){
+  width: auto !important;
+  margin-right: -15px;
+}
+.our-img img:nth-child(7){
+  width: 140px !important;
+  margin: 0 -30px;
+}
+/* .our-img img:nth-child(10){
+  width: 140px !important;
+  margin: 0 -30px;
+}
+ */
+ .our-img img:nth-child(11){
+  margin-right: 30px;
+}
+@media screen and (max-width:992px){
+  .our-img img:nth-child(7){
+    margin: 0;
+  }
+  .our-img img:nth-child(8){
+    margin-right: 0;
+  }
+}
